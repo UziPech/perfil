@@ -1,0 +1,15 @@
+﻿# Flutter/Dart ignore
+# Build outputs
+/build/
+/**/build/
+/android/.gradle/
+/ios/Pods/
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.idea/
+.vscode/
+.pub/
+# Generated files
+pubspec.lock
